@@ -599,6 +599,11 @@ adapter.
     ### **WORK IN PROGRESS**
 -->
 
+### **WORK IN PROGRESS**
+
+- (sadam6752-tech) Dependencies updated: ssh2 2.0 (SFTP copy to the NAS), `@iobroker/adapter-core` 3.5,
+  `@iobroker/dm-utils` 3.3; tests no longer run on macOS
+
 ### 0.9.1 (2026-12-10)
 
 - (sadam6752-tech) New state `cameras.<camera>.unreachable` with the role `indicator.maintenance.unreach`
