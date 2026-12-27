@@ -1,5 +1,11 @@
 # Older changes
 
+### 0.8.4 (2026-11-16)
+
+- (sadam6752-tech) Cameras: column _Online state_ and a login for UniFi Protect, so a camera behind an NVR shows
+  offline when it is off (the TCP check only reached the NVR)
+- (sadam6752-tech) Devices: _Record video_ and _Snapshot_ are greyed out on the card of an offline camera
+
 ### 0.8.3 (2026-11-15)
 
 - (sadam6752-tech) AI check: a daily report (_Report_), written by pi-agent from what its checks saw since the last

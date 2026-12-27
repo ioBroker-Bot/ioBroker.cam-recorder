@@ -1,8 +1,21 @@
 {
     "common": {
         "name": "cam-recorder",
-        "version": "0.9.1",
+        "version": "0.9.2",
         "news": {
+            "0.9.2": {
+                "en": "Dependencies updated: ssh2 2.0 for the SFTP copy to the NAS, adapter-core 3.5 and dm-utils 3.3, with fixes for known vulnerabilities",
+                "de": "Abhängigkeiten aktualisiert: ssh2 2.0 für die SFTP-Kopie auf das NAS, adapter-core 3.5 und dm-utils 3.3, mit Korrekturen für bekannte Schwachstellen",
+                "ru": "Обновлены зависимости: ssh2 2.0 для копирования на NAS по SFTP, adapter-core 3.5 и dm-utils 3.3, с исправлениями известных уязвимостей",
+                "pt": "Dependências atualizadas: ssh2 2.0 para a cópia SFTP para o NAS, adapter-core 3.5 e dm-utils 3.3, com correções de vulnerabilidades conhecidas",
+                "nl": "Afhankelijkheden bijgewerkt: ssh2 2.0 voor de SFTP-kopie naar de NAS, adapter-core 3.5 en dm-utils 3.3, met oplossingen voor bekende kwetsbaarheden",
+                "fr": "Dépendances mises à jour : ssh2 2.0 pour la copie SFTP vers le NAS, adapter-core 3.5 et dm-utils 3.3, avec des corrections de vulnérabilités connues",
+                "it": "Dipendenze aggiornate: ssh2 2.0 per la copia SFTP sul NAS, adapter-core 3.5 e dm-utils 3.3, con correzioni di vulnerabilità note",
+                "es": "Dependencias actualizadas: ssh2 2.0 para la copia SFTP al NAS, adapter-core 3.5 y dm-utils 3.3, con correcciones de vulnerabilidades conocidas",
+                "pl": "Zaktualizowano zależności: ssh2 2.0 do kopii SFTP na NAS, adapter-core 3.5 i dm-utils 3.3, z poprawkami znanych podatności",
+                "uk": "Оновлено залежності: ssh2 2.0 для копіювання на NAS через SFTP, adapter-core 3.5 і dm-utils 3.3, з виправленнями відомих вразливостей",
+                "zh-cn": "更新依赖：用于通过 SFTP 复制到 NAS 的 ssh2 2.0、adapter-core 3.5 和 dm-utils 3.3，并修复已知漏洞"
+            },
             "0.9.1": {
                 "en": "New state unreachable with the role indicator.maintenance.unreach (inverse of reachable) for the type detector of vis and iot",
                 "de": "Neuer Zustand unreachable mit der Rolle indicator.maintenance.unreach (Umkehrung von reachable) für den Typdetektor von vis und iot",
@@ -80,19 +93,6 @@
                 "pl": "Sprawdzanie AI: codzienny raport pisany przez pi-agent na podstawie tego, co jego sprawdzenia zobaczyły od ostatniego, wysyłany przez wybrane profile; stan report.send i polecenie report",
                 "uk": "Перевірка ШІ: щоденний звіт, який pi-agent пише з того, що побачили його перевірки від минулого звіту, і який надсилається через вибрані профілі; стан report.send і команда report",
                 "zh-cn": "AI 检查：每日报告，由 pi-agent 根据自上次报告以来检查所见内容撰写，并通过所选配置文件发送；状态 report.send 和命令 report"
-            },
-            "0.8.2": {
-                "en": "AI check: the new column AI of the tab Send lets a profile with criteria get the files only on a match, or wait for the check and get one message with the description; {description} and {matches} in the text",
-                "de": "KI-Prüfung: die neue Spalte KI im Reiter Senden lässt ein Profil mit Kriterien die Dateien nur bei einem Treffer erhalten oder auf die Prüfung warten und eine Nachricht mit der Beschreibung erhalten; {description} und {matches} im Text",
-                "ru": "Проверка ИИ: новый столбец «ИИ» на вкладке «Отправка» позволяет профилю с критериями получать файлы только при совпадении или ждать проверки и получать одно сообщение с описанием; {description} и {matches} в тексте",
-                "pt": "Verificação IA: a nova coluna IA da aba Envio permite a um perfil com critérios receber os ficheiros só com correspondência, ou esperar pela verificação e receber uma mensagem com a descrição; {description} e {matches} no texto",
-                "nl": "AI-controle: de nieuwe kolom AI van het tabblad Versturen laat een profiel met criteria de bestanden alleen bij een treffer krijgen, of op de controle wachten en één bericht met de beschrijving krijgen; {description} en {matches} in de tekst",
-                "fr": "Contrôle IA : la nouvelle colonne IA de l'onglet Envoi permet à un profil avec critères de recevoir les fichiers seulement si un critère est trouvé, ou d'attendre le contrôle et de recevoir un message avec la description ; {description} et {matches} dans le texte",
-                "it": "Controllo IA: la nuova colonna IA della scheda Invio permette a un profilo con criteri di ricevere i file solo con un riscontro, o di attendere il controllo e ricevere un messaggio con la descrizione; {description} e {matches} nel testo",
-                "es": "Comprobación IA: la nueva columna IA de la pestaña Envío permite a un perfil con criterios recibir los archivos solo si hay coincidencia, o esperar la comprobación y recibir un mensaje con la descripción; {description} y {matches} en el texto",
-                "pl": "Sprawdzanie AI: nowa kolumna AI na karcie Wysyłanie pozwala profilowi z kryteriami otrzymywać pliki tylko przy trafieniu albo czekać na sprawdzenie i dostać jedną wiadomość z opisem; {description} i {matches} w tekście",
-                "uk": "Перевірка ШІ: новий стовпець «ШІ» на вкладці «Надсилання» дозволяє профілю з критеріями отримувати файли лише при збігу або чекати перевірки й отримувати одне повідомлення з описом; {description} і {matches} у тексті",
-                "zh-cn": "AI 检查：发送选项卡中的新列 AI 让带条件的配置文件只在匹配时接收文件，或等待检查后接收一条带描述的消息；文本中可用 {description} 和 {matches}"
             }
         },
         "titleLang": {
